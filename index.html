@@ -56,6 +56,8 @@
 
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+  .card.wide{grid-column:1/-1}
+  .btn.sm{padding:6px 12px;font-size:13px}
   .card.feature{grid-column:1/-1;border-color:var(--navy);background:linear-gradient(135deg,#fff 60%,var(--soft))}
   .card .meta{font-size:13px;color:var(--muted);margin:4px 0 10px}
   .card p{font-size:15px;flex:1}
@@ -179,11 +181,16 @@
         <p>A command-line tool that takes any OpenAPI 3.x specification and produces a production-ready Spring Boot MCP server, so existing REST APIs can be used by AI agents. Built on OpenAPI Generator with JavaParser, Mustache templates and MapStruct. Its pipeline covers code generation, model transformation, a merge step that preserves hand-written code across regenerations, LLM-assisted enhancement, and validation against best-practice rules.</p>
         <div class="tags"><span class="tag">Java</span><span class="tag">OpenAPI</span><span class="tag">Spring Boot</span><span class="tag">MCP</span><span class="tag">JavaParser</span></div>
       </div>
-      <div class="card">
+      <div class="card wide">
         <h3>Learni: Collaborative Learning Platform</h3>
         <div class="meta">Semester 5 Software Engineering Project · 2025</div>
-        <p>A SaaS learning platform for institutions, with workspaces and groups, real-time document and whiteboard collaboration, personalised study plans, flashcards, quizzes, dashboards and chat. I worked as a full-stack developer.</p>
-        <div class="tags"><span class="tag">React</span><span class="tag">NestJS</span><span class="tag">PostgreSQL</span><span class="tag">TypeORM</span><span class="tag">Docker</span><span class="tag">AWS</span></div>
+        <p>A SaaS learning platform for institutions, built as NestJS microservices behind an API gateway. I built the AI flashcard generator, which uses Google Gemini to create flashcards from uploaded study materials, and the analytics microservice for activity logging, daily active users and study streaks that powers the user dashboard. I also built the real-time document editor and whiteboard UI, and user settings across the stack.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">NestJS</span><span class="tag">Microservices</span><span class="tag">PostgreSQL</span><span class="tag">Gemini API</span><span class="tag">Docker</span><span class="tag">AWS</span></div>
+        <div class="links" style="margin-top:14px">
+          <a class="btn sm" href="https://youtu.be/-wbgFQwWt7M" target="_blank" rel="noopener">Demo video</a>
+          <a class="btn sm" href="https://github.com/Collaborative-Learning-Platform/frontend-app" target="_blank" rel="noopener">Frontend</a>
+          <a class="btn sm" href="https://github.com/Collaborative-Learning-Platform/backend-services" target="_blank" rel="noopener">Backend</a>
+        </div>
       </div>
       <div class="card">
         <h3>IntelliFinance</h3>
