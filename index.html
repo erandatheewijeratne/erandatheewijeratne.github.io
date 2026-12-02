@@ -209,7 +209,7 @@
         <div class="tags"><span class="tag">PyTorch</span><span class="tag">CNNs</span><span class="tag">Transfer learning</span><span class="tag">MobileNetV2</span><span class="tag">EfficientNet</span><span class="tag">Edge AI</span></div>
         <div class="links" style="margin-top:14px"><a class="btn sm" href="https://github.com/dpiyumal2319/pattern-recognition-cnn-edge" target="_blank" rel="noopener">GitHub</a></div>
       </div>
-      <div class="card">
+      <div class="card wide">
         <span class="label">Mobile · Experiment</span>
         <h3>TaskPulse: Android Background Task Study</h3>
         <div class="meta">CS4473 Mobile Computing · 2026 · team of 2</div>
@@ -217,19 +217,26 @@
         <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Room</span><span class="tag">WorkManager</span><span class="tag">Android</span></div>
         <div class="links" style="margin-top:14px"><a class="btn sm" href="https://github.com/rashG1/TaskPulse" target="_blank" rel="noopener">GitHub</a></div>
       </div>
-      <div class="card">
-        <h3>IntelliFinance</h3>
-        <div class="meta">Semester 4 Software Engineering Project · 2025</div>
-        <p>An intelligent personal-finance and investment advisor with AI budgeting, stock prediction and portfolio optimisation. I built the portfolio optimiser on the back end, using the Markowitz model and Monte Carlo simulation.</p>
-        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span></div>
+      <div class="card wide">
+        <h3>IntelliFinance: Intelligent Personal Finance &amp; Investment Advisor</h3>
+        <div class="meta">Semester 4 Software Engineering Project · 2025 Apr – 2025 Jul · team project</div>
+        <p>A full-stack advisor that helps people budget, understand their risk and invest, with AI-powered budgeting, stock prediction, risk analysis and explainable recommendations.</p>
+        <p style="margin-top:10px"><b>I built the portfolio optimisation service.</b> Given a user's chosen stocks, it estimates expected returns with the CAPM model, pulls the live 10-year US Treasury yield as the risk-free rate, and uses Markowitz mean-variance optimisation to find either the maximum-Sharpe portfolio or one matched to the user's own risk level. It then runs 10,000 Monte Carlo simulations to show how likely the portfolio is to reach the user's savings target within their time frame. I also wrote its tests and the stock-selection form on the frontend.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PyPortfolioOpt</span><span class="tag">Monte Carlo</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span></div>
+        <div class="links" style="margin-top:14px">
+          <a class="btn sm" href="https://github.com/Intelligent-Advisor-Sem-4/frontend" target="_blank" rel="noopener">Frontend</a>
+          <a class="btn sm" href="https://github.com/Intelligent-Advisor-Sem-4/backend" target="_blank" rel="noopener">Backend</a>
+        </div>
       </div>
-      <div class="card">
-        <h3>Bank Transaction &amp; Loan System</h3>
-        <div class="meta">Semester 3 Database Systems Project · 2024</div>
-        <p>A full-stack banking system covering transactions, loans, branch and account management and fixed deposits. I was responsible for transaction handling.</p>
-        <div class="tags"><span class="tag">React</span><span class="tag">Express</span><span class="tag">MySQL</span></div>
+      <div class="card wide">
+        <h3>Bank A: Banking &amp; Loan Management System</h3>
+        <div class="meta">Semester 3 Database Systems Project · 2024 Sep – 2025 Jan · team of 4</div>
+        <p>A full-stack banking system with savings and checking accounts, fixed deposits, fund transfers, ATM withdrawals, branch and online loans (customers can borrow up to 60% of their fixed deposit), installment tracking and branch reports. The database was designed around ACID compliance, keys and indexing.</p>
+        <p style="margin-top:10px"><b>I built the transaction layer.</b> In MySQL I wrote the stored procedures for deposits, withdrawals and transfers (including a safe-withdrawal check against account limits), and the scheduled events and functions that record daily balances and calculate savings interest. On top of that I built the employee cash-deposit flow, which rolls the deposit back if the server fails, and a simulated ATM and cash-deposit machine.</p>
+        <div class="tags"><span class="tag">MySQL</span><span class="tag">Stored procedures</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Tailwind</span></div>
         <div class="links" style="margin-top:14px"><a class="btn sm" href="https://github.com/saai-syvendra/bank_A" target="_blank" rel="noopener">GitHub</a></div>
       </div>
+    </div>
   </div>
 </section>
 
@@ -282,7 +289,7 @@
         <li><span><b>Dean's List</b>, Semester 6 (SGPA 3.94), University of Moratuwa</span><span>2026</span></li>
         <li><span><b>Finalist (top 10)</b>, Veracity AI × Hatch Hackathon, with <a href="https://github.com/Xynera1-0/Xynera" target="_blank" rel="noopener">Xynera</a></span><span>2026</span></li>
         <li><span>IEEEXtreme 18.0: team HashHashRevolution</span><span>2024</span></li>
-        <li><span>MoraXtreme 10.0: team zerobug</span><span>2025</span></li>
+        <li><span><b>18th of 300+ teams</b>, MoraXtreme 10.0 elimination round (team ZeroBug)</span><span>2025</span></li>
         <li><span>Innovate with Ballerina Coding Challenge (IEEE SB UoM × WSO2)</span><span>2024</span></li>
         <li><span>Logistics team, HackElite 2.0 (IEEE WIE UoM)</span><span>2025</span></li>
         <li><span>Organising committee, ADScAI Summit 2025 (CSE, UoM)</span><span>2025</span></li>
@@ -294,10 +301,10 @@
       <h2>Certifications</h2>
       <ul class="list">
         <li><span>CS50AI: Introduction to AI with Python (HarvardX), in progress</span><span>2026</span></li>
-        <li><span>GitHub Foundations Skill Track (DataCamp)</span><span>2026</span></li>
+        <li><span><a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/3201c342d140fc11bf896399223106e15c8e221e" target="_blank" rel="noopener">GitHub Foundations Skill Track (DataCamp)</a></span><span>2026</span></li>
         <li><span>n8n Course Level 1 (n8n)</span><span>2026</span></li>
         <li><span>Building Transformer-Based NLP Applications (NVIDIA)</span><span>2026</span></li>
-        <li><span>Foundation: Introduction to LangGraph (LangChain)</span><span>2025</span></li>
+        <li><span><a href="https://academy.langchain.com/certificates/wfso0daspz" target="_blank" rel="noopener">Foundation: Introduction to LangGraph (LangChain)</a></span><span>2025</span></li>
         <li><span><a href="https://learn.mongodb.com/c/RCiCTVn5Ttm7tzEjLla04Q" target="_blank" rel="noopener">Getting Started with MongoDB Atlas</a></span><span>2025</span></li>
         <li><span><a href="https://badgr.com/public/assertions/689dc7833e7d8509c4e000bc" target="_blank" rel="noopener">Postman API Fundamentals Student Expert</a></span><span>2025</span></li>
         <li><span><a href="https://elearning.fao.org/pluginfile.php/3/tool_certificate/issues/1754707276/2710390214EW.pdf" target="_blank" rel="noopener">SDG Indicators under FAO Custodianship (FAO)</a></span><span>2025</span></li>
