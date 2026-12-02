@@ -21,7 +21,7 @@
   .wrap{max-width:960px;margin:0 auto;padding:0 24px}
 
   nav{position:sticky;top:0;z-index:10;background:rgba(251,251,249,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .wrap{display:flex;justify-content:flex-end;align-items:center;height:60px}
   nav .logo{font-family:Fraunces,serif;font-weight:600;font-size:20px;color:var(--navy)}
   nav ul{display:flex;gap:24px;list-style:none;font-size:14px}
   nav ul a{color:var(--muted)}
@@ -75,7 +75,7 @@
   #contact .lead{margin-bottom:22px}
 
   @media (max-width:720px){
-    nav ul{display:none}
+    nav{display:none}
     .hero{flex-direction:column;align-items:flex-start;gap:24px}
     .avatar{width:96px;height:96px;font-size:36px}
     header{padding:56px 0 48px}
@@ -88,7 +88,6 @@
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#">EW</a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
